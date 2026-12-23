@@ -40,6 +40,10 @@ ___CSS_LOADER_EXPORT___.push([module.id, `@keyframes dashing {
   height: 100%;
   position: relative;
 }
+.mm-editor.view .mm-link-points {
+  visibility: hidden;
+  pointer-events: none;
+}
 .mm-editor .mm-editor-back {
   width: 100%;
   height: 100%;
